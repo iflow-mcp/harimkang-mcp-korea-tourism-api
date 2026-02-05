@@ -1,0 +1,2 @@
+[2026-02-05 00:00:00] [INFO] 步骤2: 代码阅读完成 - 项目类型: MCP服务端项目; 语言类型: Python; 协议支持: stdio, streamable-http, sse; 是否SKILL项目: 否; 是否代理服务: 否; 项目状态: 正常
+[2026-02-05 00:00:00] [INFO] 步骤3: 本地测试完成 - 测试成功, 工具数量: 8, 环境变量: KOREA_TOURISM_API_KEY=test_key
